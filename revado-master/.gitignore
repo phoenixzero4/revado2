@@ -1,0 +1,7 @@
+/.metadata/
+.class
+.exe
+.build
+data-demo/
+
+practice/HELP.md practice/mvnw practice/mvnw.cmd practice/pom.xml practice/src practice/target
